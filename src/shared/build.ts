@@ -147,7 +147,7 @@ export class DocBuilder {
     if (this.roleOfStyle(styleId) === 'sceneHeading' && !el.scene) {
       el.scene = {
         synopsis: emptyTextJSON(), color: null, title: '', locationId: null, storyDay: '', arcBeats: {}, storylineIds: [],
-        omit: null, versions: [], estimatedSeconds: null,
+        beatId: null, omit: null, versions: [], estimatedSeconds: null,
       };
     }
     return el;

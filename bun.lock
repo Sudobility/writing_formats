@@ -5,7 +5,7 @@
     "": {
       "name": "@sudobility/writing_formats",
       "dependencies": {
-        "@sudobility/writing_core": "^0.1.10",
+        "@sudobility/writing_core": "^0.1.11",
         "fast-xml-parser": "~5.11.1",
         "fflate": "~0.8.3",
       },
@@ -60,7 +60,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/writing_core": ["@sudobility/writing_core@0.1.10", "https://npm.pkg.github.com/download/@sudobility/writing_core/0.1.10/bf003afd4aef446e262c32217b8252603d30ef37", { "dependencies": { "@noble/hashes": "~2.4.0", "harfbuzzjs": "1.6.1", "yjs": "~13.6.32", "zod": "~4.6.5" } }, "sha512-qB6R42jpIcp2/Q/trgXLulN4Zd8Cl2IFl3ZkiWEg4YGZMQuKfmoj/BWQ7Hkwlm6ld+KeavLRY+0OI0FZCbRUJA=="],
+    "@sudobility/writing_core": ["@sudobility/writing_core@0.1.11", "https://npm.pkg.github.com/download/@sudobility/writing_core/0.1.11/11f122f09d3c16a782e2ff4b1b77005462bb2f34", { "dependencies": { "@noble/hashes": "~2.4.0", "harfbuzzjs": "1.6.1", "yjs": "~13.6.32", "zod": "~4.6.5" } }, "sha512-jjyK7zAlvVndPrSUNLITnSY97ZQurJxzdFCfiC0c+ghd2aD4w3q/Iy/XPaaepRnfbRNx8B65jZBNFIwHXENXvg=="],
 
     "@types/chai": ["@types/chai@5.2.3", "", { "dependencies": { "@types/deep-eql": "*", "assertion-error": "^2.0.1" } }, "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA=="],
 
