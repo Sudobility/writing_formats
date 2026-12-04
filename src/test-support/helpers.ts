@@ -23,7 +23,10 @@ export function validate(doc: DocumentJSON) {
   return issues.map((i) => `${i.code} ${i.severity}: ${i.message}`);
 }
 
-import { createSeededIdSource as seeded, layoutDocument, openDocument } from '@sudobility/writing_core';
+import { createSeededIdSource as seeded, openDocument } from '@sudobility/writing_core';
+// layoutDocument moved to the /engine subpath so writing_core's root barrel stays free of the ~10 MB
+// font/layout engine (lets the web app tree-shake it into a lazy chunk); it is the heavy engine entry.
+import { layoutDocument } from '@sudobility/writing_core/engine';
 
 /** Lays a document out with writing_core's engine and returns page count and diagnostic count. */
 export function layoutPages(doc: DocumentJSON): { pages: number; diagnostics: number } {
